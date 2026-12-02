@@ -28,6 +28,9 @@
         "type": "git",
         "url": "https://github.com/BlackrockDigital/startbootstrap-new-age.git"
     },
+    "engines": {
+        "node": "26.x"
+    },
     "dependencies": {
         "@fortawesome/fontawesome-free": "5.10.2",
         "bootstrap": "4.3.1",
@@ -36,16 +39,16 @@
         "simple-line-icons": "2.4.1"
     },
     "devDependencies": {
-        "browser-sync": "2.26.7",
+        "browser-sync": "3.0.4",
         "del": "5.1.0",
-        "gulp": "4.0.2",
-        "gulp-autoprefixer": "7.0.0",
-        "gulp-clean-css": "4.2.0",
-        "gulp-header": "2.0.9",
+        "gulp": "5.0.1",
+        "gulp-autoprefixer": "8.0.0",
+        "gulp-clean-css": "4.3.0",
+        "gulp-header": "2.0.12",
         "gulp-plumber": "^1.2.1",
-        "gulp-rename": "1.4.0",
-        "gulp-sass": "4.0.2",
+        "gulp-rename": "2.1.0",
+        "gulp-sass": "6.0.1",
         "gulp-uglify": "3.0.2",
-        "merge-stream": "2.0.0"
+        "sass": "1.108.2"
     }
 }
